@@ -2,3 +2,4 @@ vless://9f3e7a1c-4b6d-4e8a-9c2f-5d7a1b3e6f90@biography-copyright-products-read.t
 vless://2a2b240c-ef22-4c11-bbd3-92256b0ba200@89.106.84.208:25637?encryption=none&security=none&type=ws&host=89.106.84.208&path=%2Fc33e8b8282ec8ff7#美国-迈阿密-ObsdnHost
 hysteria2://65bbd2367ac20e43ab04b352b81eef6c@fi14.bot-hosting.cloud:26277/?insecure=1&sni=fi14.bot-hosting.cloud#芬兰-赫尔辛基-BotHosting
 hysteria2://18937e34560da3975c8d0b08a41bf4a4@51.75.118.169:20243/?insecure=1&sni=51.75.118.169#法国-格拉沃利讷-Katabump
+hysteria2://da72ca4a-035a-463a-894a-ed740dcc78f4@us4.nodaroo.fun:25708?insecure=1&sni=us4.nodaroo.fun#%E7%BE%8E%E5%9B%BD-%E6%B4%9B%E6%9D%89%E7%9F%B6-Nodaroo
