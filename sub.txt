@@ -3,3 +3,4 @@ hysteria2://18937e34560da3975c8d0b08a41bf4a4@51.75.118.169:20243/?insecure=1&sni
 hysteria2://Hy2-Vx9fK7qZ2mX8wR4tP6s@45.13.236.245:26087/?sni=45.13.236.245&insecure=1#德国-Vortexa
 hysteria2://F2bUIM6mYdQD8ZR7TXjUwhBg@38.135.179.15:10175?insecure=1&sni=free.ca-1.lemonhost.me#加拿大-多伦多-LemonHost
 hysteria2://TymKWmrjkbEFOME6_JO_DofI@node18.botkeep.cloud:61897/?insecure=1&sni=node18.botkeep.cloud#Botkeep
+hysteria2://Hy2-mK7xQ9pL4sV8nR3t@skymeditatebot.coalbyte.fun:27108/?insecure=1&sni=skymeditatebot.coalbyte.fun#法国-里尔-CoalByte
