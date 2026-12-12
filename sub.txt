@@ -4,3 +4,4 @@ hysteria2://Hy2-Vx9fK7qZ2mX8wR4tP6s@45.13.236.245:26087/?sni=45.13.236.245&insec
 hysteria2://F2bUIM6mYdQD8ZR7TXjUwhBg@38.135.179.15:10175?insecure=1&sni=free.ca-1.lemonhost.me#加拿大-多伦多-LemonHost
 hysteria2://TymKWmrjkbEFOME6_JO_DofI@node18.botkeep.cloud:61897/?insecure=1&sni=node18.botkeep.cloud#Botkeep
 hysteria2://Hy2-mK7xQ9pL4sV8nR3t@skymeditatebot.coalbyte.fun:27108/?insecure=1&sni=skymeditatebot.coalbyte.fun#法国-里尔-CoalByte
+hysteria2://dhqkkMOkcQ5rptDw3cam80ky@51.255.209.203:25566?insecure=1&sni=51.255.209.203#%E6%B3%95%E5%9B%BD-%E5%B7%B4%E9%BB%8E-Arkya
