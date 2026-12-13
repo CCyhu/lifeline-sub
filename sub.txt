@@ -8,3 +8,4 @@ hysteria2://dhqkkMOkcQ5rptDw3cam80ky@51.255.209.203:25566?insecure=1&sni=51.255.
 hysteria2://Hy2Fr8151-9Kx7Qm2Lp8Vz@node1.hostlio.fr:8151/?insecure=1&sni=node1.hostlio.fr#%E6%B3%95%E5%9B%BD-%E6%B3%95%E5%9B%BD-Hostlio
 hysteria2://9D3EIk0TChT9uSQMoC3Znc3j@node.zytrano.top:7072/?insecure=1&sni=www.bing.com#德国-纽伦堡-zytrano
 vless://a5b20d55-842b-4f24-8f0e-ddab0c392c47@23.229.49.79:25566?encryption=none&security=none&type=tcp#%E5%8A%A0%E6%8B%BF%E5%A4%A7-%E8%92%99%E7%89%B9%E5%88%A9%E5%B0%94-Cherry
+hysteria2://TelSIQWykb8g1ulNE_JxxnP0@45.131.65.244:30031/?sni=www.bing.com&insecure=1#%E5%BE%B7%E5%9B%BD-HostShip
