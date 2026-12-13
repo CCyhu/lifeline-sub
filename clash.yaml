@@ -84,6 +84,14 @@ proxies:
     network: 'tcp'
     tls: false
     udp: true
+  - name: '德国-HostShip'
+    type: 'hysteria2'
+    server: '45.131.65.244'
+    port: 30031
+    password: 'TelSIQWykb8g1ulNE_JxxnP0'
+    sni: 'www.bing.com'
+    skip-cert-verify: true
+    udp: true
 proxy-groups:
   - name: PROXY
     type: select
@@ -98,5 +106,6 @@ proxy-groups:
       - '法国-法国-Hostlio'
       - '德国-纽伦堡-zytrano'
       - '加拿大-蒙特利尔-Cherry'
+      - '德国-HostShip'
 rules:
   - MATCH,PROXY
