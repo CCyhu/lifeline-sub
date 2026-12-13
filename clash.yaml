@@ -60,14 +60,6 @@ proxies:
     sni: '51.255.209.203'
     skip-cert-verify: true
     udp: true
-  - name: '法国-法国-Hostlio'
-    type: 'hysteria2'
-    server: 'node1.hostlio.fr'
-    port: 8151
-    password: 'Hy2Fr8151-9Kx7Qm2Lp8Vz'
-    sni: 'node1.hostlio.fr'
-    skip-cert-verify: true
-    udp: true
   - name: '加拿大-蒙特利尔-Cherry'
     type: 'vless'
     server: '23.229.49.79'
@@ -87,7 +79,6 @@ proxy-groups:
       - 'Botkeep'
       - '法国-里尔-CoalByte'
       - '法国-巴黎-Arkya'
-      - '法国-法国-Hostlio'
       - '加拿大-蒙特利尔-Cherry'
 rules:
   - MATCH,PROXY
