@@ -68,14 +68,6 @@ proxies:
     sni: 'node1.hostlio.fr'
     skip-cert-verify: true
     udp: true
-  - name: '德国-纽伦堡-zytrano'
-    type: 'hysteria2'
-    server: 'node.zytrano.top'
-    port: 7072
-    password: '9D3EIk0TChT9uSQMoC3Znc3j'
-    sni: 'www.bing.com'
-    skip-cert-verify: true
-    udp: true
   - name: '加拿大-蒙特利尔-Cherry'
     type: 'vless'
     server: '23.229.49.79'
@@ -83,14 +75,6 @@ proxies:
     uuid: 'a5b20d55-842b-4f24-8f0e-ddab0c392c47'
     network: 'tcp'
     tls: false
-    udp: true
-  - name: '德国-HostShip'
-    type: 'hysteria2'
-    server: '45.131.65.244'
-    port: 30031
-    password: 'TelSIQWykb8g1ulNE_JxxnP0'
-    sni: 'www.bing.com'
-    skip-cert-verify: true
     udp: true
 proxy-groups:
   - name: PROXY
@@ -104,8 +88,6 @@ proxy-groups:
       - '法国-里尔-CoalByte'
       - '法国-巴黎-Arkya'
       - '法国-法国-Hostlio'
-      - '德国-纽伦堡-zytrano'
       - '加拿大-蒙特利尔-Cherry'
-      - '德国-HostShip'
 rules:
   - MATCH,PROXY
