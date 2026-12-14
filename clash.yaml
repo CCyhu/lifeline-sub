@@ -84,6 +84,14 @@ proxies:
     sni: 'www.bing.com'
     skip-cert-verify: true
     udp: true
+  - name: '美国-洛杉矶-QFiCloud'
+    type: 'hysteria2'
+    server: 'gs1.ca.qficloud.com'
+    port: 7442
+    password: 'zxkZ9GRO9CHmFGTPFHzfIFzr'
+    sni: 'www.bing.com'
+    skip-cert-verify: true
+    udp: true
 proxy-groups:
   - name: PROXY
     type: select
@@ -98,5 +106,6 @@ proxy-groups:
       - '加拿大-蒙特利尔-Cherry'
       - '德国-HostShip'
       - '美国-阿什本-CloudeWave'
+      - '美国-洛杉矶-QFiCloud'
 rules:
   - MATCH,PROXY
