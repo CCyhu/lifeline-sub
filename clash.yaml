@@ -68,6 +68,22 @@ proxies:
     network: 'tcp'
     tls: false
     udp: true
+  - name: '德国-HostShip'
+    type: 'hysteria2'
+    server: '45.131.65.244'
+    port: 30031
+    password: 'TelSIQWykb8g1ulNE_JxxnP0'
+    sni: 'www.bing.com'
+    skip-cert-verify: true
+    udp: true
+  - name: '美国-阿什本-CloudeWave'
+    type: 'hysteria2'
+    server: 'free1.cloudewave.in'
+    port: 26071
+    password: '0vKO3QU19wlDLSZ9YZjDWift'
+    sni: 'www.bing.com'
+    skip-cert-verify: true
+    udp: true
 proxy-groups:
   - name: PROXY
     type: select
@@ -80,5 +96,7 @@ proxy-groups:
       - '法国-里尔-CoalByte'
       - '法国-巴黎-Arkya'
       - '加拿大-蒙特利尔-Cherry'
+      - '德国-HostShip'
+      - '美国-阿什本-CloudeWave'
 rules:
   - MATCH,PROXY
