@@ -92,14 +92,6 @@ proxies:
     sni: 'www.bing.com'
     skip-cert-verify: true
     udp: true
-  - name: '西班牙-安达卢西亚-DecibelNodes'
-    type: 'hysteria2'
-    server: 'eu-es-01.decibelnodes.xyz'
-    port: 2047
-    password: 'izJt1ds6eVDlaDqSDLdeBk44'
-    sni: 'www.bing.com'
-    skip-cert-verify: true
-    udp: true
 proxy-groups:
   - name: PROXY
     type: select
@@ -115,6 +107,5 @@ proxy-groups:
       - '德国-HostShip'
       - '美国-阿什本-CloudeWave'
       - '美国-洛杉矶-QFiCloud'
-      - '西班牙-安达卢西亚-DecibelNodes'
 rules:
   - MATCH,PROXY
