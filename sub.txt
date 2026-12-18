@@ -9,3 +9,4 @@ vless://a5b20d55-842b-4f24-8f0e-ddab0c392c47@23.229.49.79:25566?encryption=none&
 hysteria2://TelSIQWykb8g1ulNE_JxxnP0@45.131.65.244:30031/?sni=www.bing.com&insecure=1#%E5%BE%B7%E5%9B%BD-HostShip
 hysteria2://0vKO3QU19wlDLSZ9YZjDWift@free1.cloudewave.in:26071?insecure=1&sni=www.bing.com#%E7%BE%8E%E5%9B%BD-%E9%98%BF%E4%BB%80%E6%9C%AC-CloudeWave
 hysteria2://zxkZ9GRO9CHmFGTPFHzfIFzr@gs1.ca.qficloud.com:7442?insecure=1&sni=www.bing.com#%E7%BE%8E%E5%9B%BD-%E6%B4%9B%E6%9D%89%E7%9F%B6-QFiCloud
+hysteria2://668cf70a2f6d66b359641290@us-az-phx.hostbu.com:5067/?sni=www.bing.com&insecure=1#美国-凤凰城-HostBu
