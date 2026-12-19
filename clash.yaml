@@ -100,6 +100,14 @@ proxies:
     sni: 'www.bing.com'
     skip-cert-verify: true
     udp: true
+  - name: '加拿大-Enzonic'
+    type: 'hysteria2'
+    server: 'ca35.enzonic.com'
+    port: 25794
+    password: 'K7PVALDpaeKQVC9OceOnVh5k'
+    sni: 'www.bing.com'
+    skip-cert-verify: true
+    udp: true
 proxy-groups:
   - name: PROXY
     type: select
@@ -116,5 +124,6 @@ proxy-groups:
       - '美国-阿什本-CloudeWave'
       - '美国-洛杉矶-QFiCloud'
       - '美国-凤凰城-HostBu'
+      - '加拿大-Enzonic'
 rules:
   - MATCH,PROXY
