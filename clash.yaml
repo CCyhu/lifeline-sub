@@ -76,14 +76,6 @@ proxies:
     sni: 'www.bing.com'
     skip-cert-verify: true
     udp: true
-  - name: '美国-阿什本-CloudeWave'
-    type: 'hysteria2'
-    server: 'free1.cloudewave.in'
-    port: 26071
-    password: '0vKO3QU19wlDLSZ9YZjDWift'
-    sni: 'www.bing.com'
-    skip-cert-verify: true
-    udp: true
   - name: '美国-洛杉矶-QFiCloud'
     type: 'hysteria2'
     server: 'gs1.ca.qficloud.com'
@@ -108,6 +100,14 @@ proxies:
     sni: 'www.bing.com'
     skip-cert-verify: true
     udp: true
+  - name: '美国-弗吉尼亚-Mortar'
+    type: 'hysteria2'
+    server: '40.160.61.183'
+    port: 11791
+    password: '41eac4d6-7477-4864-8a37-d29f455e9185'
+    sni: 'www.bing.com'
+    skip-cert-verify: true
+    udp: true
 proxy-groups:
   - name: PROXY
     type: select
@@ -121,9 +121,9 @@ proxy-groups:
       - '法国-巴黎-Arkya'
       - '加拿大-蒙特利尔-Cherry'
       - '德国-HostShip'
-      - '美国-阿什本-CloudeWave'
       - '美国-洛杉矶-QFiCloud'
       - '美国-凤凰城-HostBu'
       - '加拿大-Enzonic'
+      - '美国-弗吉尼亚-Mortar'
 rules:
   - MATCH,PROXY
