@@ -20,14 +20,6 @@ proxies:
     sni: '51.75.118.169'
     skip-cert-verify: true
     udp: true
-  - name: '德国-Vortexa'
-    type: 'hysteria2'
-    server: '45.13.236.245'
-    port: 26087
-    password: 'Hy2-Vx9fK7qZ2mX8wR4tP6s'
-    sni: '45.13.236.245'
-    skip-cert-verify: true
-    udp: true
   - name: '加拿大-多伦多-LemonHost'
     type: 'hysteria2'
     server: '38.135.179.15'
@@ -59,14 +51,6 @@ proxies:
     password: 'dhqkkMOkcQ5rptDw3cam80ky'
     sni: '51.255.209.203'
     skip-cert-verify: true
-    udp: true
-  - name: '加拿大-蒙特利尔-Cherry'
-    type: 'vless'
-    server: '23.229.49.79'
-    port: 25566
-    uuid: 'a5b20d55-842b-4f24-8f0e-ddab0c392c47'
-    network: 'tcp'
-    tls: false
     udp: true
   - name: '德国-HostShip'
     type: 'hysteria2'
@@ -114,12 +98,10 @@ proxy-groups:
     proxies:
       - '芬兰-赫尔辛基-BotHosting'
       - '法国-格拉沃利讷-Katabump'
-      - '德国-Vortexa'
       - '加拿大-多伦多-LemonHost'
       - 'Botkeep'
       - '法国-里尔-CoalByte'
       - '法国-巴黎-Arkya'
-      - '加拿大-蒙特利尔-Cherry'
       - '德国-HostShip'
       - '美国-洛杉矶-QFiCloud'
       - '美国-凤凰城-HostBu'
