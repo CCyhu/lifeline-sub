@@ -92,6 +92,14 @@ proxies:
     sni: 'www.bing.com'
     skip-cert-verify: true
     udp: true
+  - name: '荷兰-阿姆斯特丹-Br9lo'
+    type: 'hysteria2'
+    server: '45.94.31.109'
+    port: 8214
+    password: 'Hy2_9f27c4a81bd643e5a0c7'
+    sni: 'www.bing.com'
+    skip-cert-verify: true
+    udp: true
 proxy-groups:
   - name: PROXY
     type: select
