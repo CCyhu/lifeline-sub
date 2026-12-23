@@ -5,8 +5,8 @@ hysteria2://TymKWmrjkbEFOME6_JO_DofI@node18.botkeep.cloud:61897/?insecure=1&sni=
 hysteria2://Hy2-mK7xQ9pL4sV8nR3t@skymeditatebot.coalbyte.fun:27108/?insecure=1&sni=skymeditatebot.coalbyte.fun#法国-里尔-CoalByte
 hysteria2://dhqkkMOkcQ5rptDw3cam80ky@51.255.209.203:25566?insecure=1&sni=51.255.209.203#%E6%B3%95%E5%9B%BD-%E5%B7%B4%E9%BB%8E-Arkya
 hysteria2://TelSIQWykb8g1ulNE_JxxnP0@45.131.65.244:30031/?sni=www.bing.com&insecure=1#%E5%BE%B7%E5%9B%BD-HostShip
-hysteria2://0vKO3QU19wlDLSZ9YZjDWift@free1.cloudewave.in:26071?insecure=1&sni=www.bing.com#%E7%BE%8E%E5%9B%BD-%E9%98%BF%E4%BB%80%E6%9C%AC-CloudeWave
 hysteria2://zxkZ9GRO9CHmFGTPFHzfIFzr@gs1.ca.qficloud.com:7442?insecure=1&sni=www.bing.com#%E7%BE%8E%E5%9B%BD-%E6%B4%9B%E6%9D%89%E7%9F%B6-QFiCloud
 hysteria2://668cf70a2f6d66b359641290@us-az-phx.hostbu.com:5067/?sni=www.bing.com&insecure=1#美国-凤凰城-HostBu
 hysteria2://K7PVALDpaeKQVC9OceOnVh5k@ca35.enzonic.com:25794/?insecure=1&sni=www.bing.com#加拿大-Enzonic
+hysteria2://41eac4d6-7477-4864-8a37-d29f455e9185@40.160.61.183:11791/?sni=www.bing.com&insecure=1#美国-弗吉尼亚-Mortar
 hysteria2://Hy2_9f27c4a81bd643e5a0c7@45.94.31.109:8214?insecure=1&sni=www.bing.com#荷兰-阿姆斯特丹-Br9lo
