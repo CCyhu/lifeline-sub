@@ -100,6 +100,14 @@ proxies:
     sni: 'www.bing.com'
     skip-cert-verify: true
     udp: true
+  - name: '德国-Scyed'
+    type: 'hysteria2'
+    server: '130.193.96.121'
+    port: 24009
+    password: 'zjcCqmTmhrGQfigZs99gJ_ZU'
+    sni: 'www.bing.com'
+    skip-cert-verify: true
+    udp: true
 proxy-groups:
   - name: PROXY
     type: select
@@ -115,5 +123,7 @@ proxy-groups:
       - '美国-凤凰城-HostBu'
       - '加拿大-Enzonic'
       - '美国-弗吉尼亚-Mortar'
+      - '荷兰-阿姆斯特丹-Br9lo'
+      - '德国-Scyed'
 rules:
   - MATCH,PROXY

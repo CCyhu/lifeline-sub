@@ -10,3 +10,4 @@ hysteria2://668cf70a2f6d66b359641290@us-az-phx.hostbu.com:5067/?sni=www.bing.com
 hysteria2://K7PVALDpaeKQVC9OceOnVh5k@ca35.enzonic.com:25794/?insecure=1&sni=www.bing.com#加拿大-Enzonic
 hysteria2://41eac4d6-7477-4864-8a37-d29f455e9185@40.160.61.183:11791/?sni=www.bing.com&insecure=1#美国-弗吉尼亚-Mortar
 hysteria2://Hy2_9f27c4a81bd643e5a0c7@45.94.31.109:8214?insecure=1&sni=www.bing.com#荷兰-阿姆斯特丹-Br9lo
+hysteria2://zjcCqmTmhrGQfigZs99gJ_ZU@130.193.96.121:24009/?sni=www.bing.com&insecure=1#德国-Scyed
