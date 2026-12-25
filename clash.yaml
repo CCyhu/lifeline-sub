@@ -108,6 +108,14 @@ proxies:
     sni: 'www.bing.com'
     skip-cert-verify: true
     udp: true
+  - name: '捷克-BlazeHost'
+    type: 'hysteria2'
+    server: '185.229.223.10'
+    port: 25582
+    password: '5ea12e0e54f2cbb2fcbc9a8c583fa356'
+    sni: 'blazehost.cloud'
+    skip-cert-verify: true
+    udp: true
 proxy-groups:
   - name: PROXY
     type: select
@@ -125,5 +133,6 @@ proxy-groups:
       - '美国-弗吉尼亚-Mortar'
       - '荷兰-阿姆斯特丹-Br9lo'
       - '德国-Scyed'
+      - '捷克-BlazeHost'
 rules:
   - MATCH,PROXY
