@@ -116,12 +116,21 @@ proxies:
     sni: 'blazehost.cloud'
     skip-cert-verify: true
     udp: true
+      - '法国图卢兹家宽-HytLabs'
   - name: '法国-Antasia'
     type: 'hysteria2'
     server: 'game.antasia.fr'
     port: 25870
     password: '37be73bc3ffe542a2702d129b1226bb5'
     sni: 'antasia.cloud'
+    skip-cert-verify: true
+    udp: true
+  - name: '法国图卢兹家宽-HytLabs'
+    type: 'hysteria2'
+    server: 'play.hytlabs.com'
+    port: 31013
+    password: '87dadd0deca33852158eb3a01a172bde'
+    sni: 'hytlabs.com'
     skip-cert-verify: true
     udp: true
 proxy-groups:
