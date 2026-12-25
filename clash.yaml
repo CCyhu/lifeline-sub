@@ -116,14 +116,6 @@ proxies:
     sni: 'blazehost.cloud'
     skip-cert-verify: true
     udp: true
-  - name: '德国-法兰克福-StackDB'
-    type: 'hysteria2'
-    server: '176.100.39.189'
-    port: 1309
-    password: '4ba369d4f663f829c9ed71bfae0e6f7f'
-    sni: 'stackdb.eu'
-    skip-cert-verify: true
-    udp: true
 proxy-groups:
   - name: PROXY
     type: select
@@ -142,6 +134,5 @@ proxy-groups:
       - '荷兰-阿姆斯特丹-Br9lo'
       - '德国-Scyed'
       - '捷克-BlazeHost'
-      - '德国-法兰克福-StackDB'
 rules:
   - MATCH,PROXY
