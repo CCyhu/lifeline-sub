@@ -36,14 +36,6 @@ proxies:
     sni: 'node18.botkeep.cloud'
     skip-cert-verify: true
     udp: true
-  - name: '法国-里尔-CoalByte'
-    type: 'hysteria2'
-    server: 'skymeditatebot.coalbyte.fun'
-    port: 27108
-    password: 'Hy2-mK7xQ9pL4sV8nR3t'
-    sni: 'skymeditatebot.coalbyte.fun'
-    skip-cert-verify: true
-    udp: true
   - name: '法国-巴黎-Arkya'
     type: 'hysteria2'
     server: '51.255.209.203'
@@ -142,7 +134,6 @@ proxy-groups:
       - '法国-格拉沃利讷-Katabump'
       - '加拿大-多伦多-LemonHost'
       - 'Botkeep'
-      - '法国-里尔-CoalByte'
       - '法国-巴黎-Arkya'
       - '德国-HostShip'
       - '美国-洛杉矶-QFiCloud'
