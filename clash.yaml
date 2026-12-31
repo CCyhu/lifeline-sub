@@ -92,14 +92,6 @@ proxies:
     sni: 'www.bing.com'
     skip-cert-verify: true
     udp: true
-  - name: '德国-Scyed'
-    type: 'hysteria2'
-    server: '130.193.96.121'
-    port: 24009
-    password: 'zjcCqmTmhrGQfigZs99gJ_ZU'
-    sni: 'www.bing.com'
-    skip-cert-verify: true
-    udp: true
   - name: '捷克-BlazeHost'
     type: 'hysteria2'
     server: '185.229.223.10'
@@ -108,7 +100,6 @@ proxies:
     sni: 'blazehost.cloud'
     skip-cert-verify: true
     udp: true
-      - '法国图卢兹家宽-HytLabs'
   - name: '法国-Antasia'
     type: 'hysteria2'
     server: 'game.antasia.fr'
@@ -117,12 +108,20 @@ proxies:
     sni: 'antasia.cloud'
     skip-cert-verify: true
     udp: true
-  - name: '法国图卢兹家宽-HytLabs'
+  - name: '美国-BoltHost家宽'
     type: 'hysteria2'
-    server: 'play.hytlabs.com'
-    port: 31013
-    password: '87dadd0deca33852158eb3a01a172bde'
-    sni: 'hytlabs.com'
+    server: '40.160.61.183'
+    port: 11751
+    password: '5c88c748371f135e63bf9ffd9354566f'
+    sni: 'bolthost.website'
+    skip-cert-verify: true
+    udp: true
+  - name: '法国-QuentinP'
+    type: 'hysteria2'
+    server: '46.105.56.35'
+    port: 25566
+    password: '579fcbb7a4efbd9711eaa8b7a2ae3611'
+    sni: 'quentinp.fr'
     skip-cert-verify: true
     udp: true
 proxy-groups:
@@ -141,7 +140,8 @@ proxy-groups:
       - '加拿大-Enzonic'
       - '美国-弗吉尼亚-Mortar'
       - '荷兰-阿姆斯特丹-Br9lo'
-      - '德国-Scyed'
       - '捷克-BlazeHost'
+      - '美国-BoltHost家宽'
+      - '法国-QuentinP'
 rules:
   - MATCH,PROXY
