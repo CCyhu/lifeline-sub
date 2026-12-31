@@ -124,6 +124,14 @@ proxies:
     sni: 'quentinp.fr'
     skip-cert-verify: true
     udp: true
+  - name: '印度-LismoCloud'
+    type: 'hysteria2'
+    server: 'freeind02.lismocloud.tech'
+    port: 25540
+    password: '63d7f8f278aa60d5ab7b159474fe3c8e'
+    sni: 'lismo.cloud'
+    skip-cert-verify: true
+    udp: true
 proxy-groups:
   - name: PROXY
     type: select
@@ -143,5 +151,6 @@ proxy-groups:
       - '捷克-BlazeHost'
       - '美国-BoltHost家宽'
       - '法国-QuentinP'
+      - '印度-LismoCloud'
 rules:
   - MATCH,PROXY
