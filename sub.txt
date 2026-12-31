@@ -14,3 +14,4 @@ hysteria2://37be73bc3ffe542a2702d129b1226bb5@game.antasia.fr:25870?sni=antasia.c
 hysteria2://5c88c748371f135e63bf9ffd9354566f@40.160.61.183:11751/?insecure=1&sni=bolthost.website#美国-BoltHost家宽
 hysteria2://579fcbb7a4efbd9711eaa8b7a2ae3611@46.105.56.35:25566/?insecure=1&sni=quentinp.fr#法国-QuentinP
 hysteria2://63d7f8f278aa60d5ab7b159474fe3c8e@freeind02.lismocloud.tech:25540/?sni=lismo.cloud&insecure=1&alpn=h3#印度-LismoCloud
+hysteria2://vheBo1PtiTLqzebJnYgsaJgXKV_iQ40q@51.77.174.159:4181/?sni=nemeahosting.com&insecure=1&alpn=h3#法国-Nemea

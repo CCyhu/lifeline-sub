@@ -132,6 +132,14 @@ proxies:
     sni: 'lismo.cloud'
     skip-cert-verify: true
     udp: true
+  - name: '法国-Nemea'
+    type: 'hysteria2'
+    server: '51.77.174.159'
+    port: 4181
+    password: 'vheBo1PtiTLqzebJnYgsaJgXKV_iQ40q'
+    sni: 'nemeahosting.com'
+    skip-cert-verify: true
+    udp: true
 proxy-groups:
   - name: PROXY
     type: select
@@ -152,5 +160,6 @@ proxy-groups:
       - '美国-BoltHost家宽'
       - '法国-QuentinP'
       - '印度-LismoCloud'
+      - '法国-Nemea'
 rules:
   - MATCH,PROXY
