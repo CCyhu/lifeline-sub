@@ -140,6 +140,14 @@ proxies:
     sni: 'nemeahosting.com'
     skip-cert-verify: true
     udp: true
+  - name: '德国-StelarCloud'
+    type: 'hysteria2'
+    server: 'project.metahosting.shop'
+    port: 2006
+    password: 'f7d8be175f35ec15bd85393476bb1572'
+    sni: 'project.metahosting.shop'
+    skip-cert-verify: true
+    udp: true
 proxy-groups:
   - name: PROXY
     type: select
@@ -161,5 +169,6 @@ proxy-groups:
       - '法国-QuentinP'
       - '印度-LismoCloud'
       - '法国-Nemea'
+      - '德国-StelarCloud'
 rules:
   - MATCH,PROXY

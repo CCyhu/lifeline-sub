@@ -15,3 +15,4 @@ hysteria2://5c88c748371f135e63bf9ffd9354566f@40.160.61.183:11751/?insecure=1&sni
 hysteria2://579fcbb7a4efbd9711eaa8b7a2ae3611@46.105.56.35:25566/?insecure=1&sni=quentinp.fr#法国-QuentinP
 hysteria2://63d7f8f278aa60d5ab7b159474fe3c8e@freeind02.lismocloud.tech:25540/?sni=lismo.cloud&insecure=1&alpn=h3#印度-LismoCloud
 hysteria2://vheBo1PtiTLqzebJnYgsaJgXKV_iQ40q@51.77.174.159:4181/?sni=nemeahosting.com&insecure=1&alpn=h3#法国-Nemea
+hysteria2://f7d8be175f35ec15bd85393476bb1572@project.metahosting.shop:2006/?sni=project.metahosting.shop&insecure=1#%E5%BE%B7%E5%9B%BD-StelarCloud
